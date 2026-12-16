@@ -1,0 +1,13 @@
+{
+  "_info": "Was die Anlagen an der Oberfläche verarbeiten. Je Eingang: Ausgänge mit Anteil pro verarbeiteter Einheit. Rezepte mit mehreren Zutaten (Bronze, Stahl, Glas, Ziegel) folgen in Meilenstein 2.",
+  "trenn": {
+    "erde": {"humus": 0.4, "sand": 0.25, "kies": 0.2, "lehm": 0.15}
+  },
+  "ofen": {
+    "eisenerz": {"eisenbarren": 0.5, "schlacke": 0.5},
+    "kupfererz": {"kupferbarren": 0.5, "schlacke": 0.5},
+    "zinnerz": {"zinnbarren": 0.5, "schlacke": 0.5},
+    "silbererz": {"silberbarren": 0.5, "schlacke": 0.5},
+    "golderz": {"goldbarren": 0.5, "schlacke": 0.5}
+  }
+}

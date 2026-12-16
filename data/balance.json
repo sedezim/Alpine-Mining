@@ -1,0 +1,9 @@
+{
+  "_info": "Allgemeine Werte. offline: Obergrenze in Stunden, Effizienz (Anteil der normalen Leistung), Schrittweite der Simulation in Sekunden. wages.min_speed = so schnell arbeiten unbezahlte Arbeiter noch (keine Schulden).",
+  "version": 1,
+  "autosave_interval": 20,
+  "start": {"franken": 25, "crystals": 5},
+  "offline": {"cap_hours": 8, "efficiency": 0.75, "step": 2.0, "min_seconds": 60},
+  "wages": {"min_speed": 0.3},
+  "income_window": 30
+}

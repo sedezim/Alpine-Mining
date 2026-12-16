@@ -1,0 +1,27 @@
+{
+  "_info": "Erfolge: stat erreicht goal -> Belohnung crystals (Bergkristalle). steam_id für eine spätere PC-Version.",
+  "achievements": [
+    {"id": "mine_100", "name": "Erste Schaufel", "desc": "Baue 100 Einheiten ab", "stat": "mined_total", "goal": 100, "crystals": 1, "steam_id": "ACH_MINE_100"},
+    {"id": "mine_10k", "name": "Fleissige Hauer", "desc": "Baue 10'000 Einheiten ab", "stat": "mined_total", "goal": 10000, "crystals": 2, "steam_id": "ACH_MINE_10K"},
+    {"id": "mine_1m", "name": "Bergversetzer", "desc": "Baue 1 Million Einheiten ab", "stat": "mined_total", "goal": 1000000, "crystals": 10, "steam_id": "ACH_MINE_1M"},
+    {"id": "depth_3", "name": "Tiefer hinab", "desc": "Öffne Ebene 3", "stat": "depth", "goal": 3, "crystals": 1, "steam_id": "ACH_DEPTH_3"},
+    {"id": "depth_5", "name": "Im Fels", "desc": "Öffne Ebene 5", "stat": "depth", "goal": 5, "crystals": 2, "steam_id": "ACH_DEPTH_5"},
+    {"id": "depth_8", "name": "Erzader", "desc": "Öffne Ebene 8 (Eisenerz)", "stat": "depth", "goal": 8, "crystals": 3, "steam_id": "ACH_DEPTH_8"},
+    {"id": "depth_12", "name": "Goldgräber", "desc": "Öffne Ebene 12 (Golderz)", "stat": "depth", "goal": 12, "crystals": 5, "steam_id": "ACH_DEPTH_12"},
+    {"id": "depth_15", "name": "Herz des Berges", "desc": "Öffne Ebene 15", "stat": "depth", "goal": 15, "crystals": 10, "steam_id": "ACH_DEPTH_15"},
+    {"id": "earn_1k", "name": "Erster Lohn", "desc": "Verdiene 1'000 Franken", "stat": "franken_earned", "goal": 1000, "crystals": 1, "steam_id": "ACH_EARN_1K"},
+    {"id": "earn_1m", "name": "Bergbaron", "desc": "Verdiene 1 Million Franken", "stat": "franken_earned", "goal": 1000000, "crystals": 5, "steam_id": "ACH_EARN_1M"},
+    {"id": "earn_1b", "name": "Alpenkönig", "desc": "Verdiene 1 Milliarde Franken", "stat": "franken_earned", "goal": 1000000000, "crystals": 15, "steam_id": "ACH_EARN_1B"},
+    {"id": "workers_10", "name": "Kleiner Trupp", "desc": "Heuere 10 Arbeiter an", "stat": "workers_hired", "goal": 10, "crystals": 1, "steam_id": "ACH_WORKERS_10"},
+    {"id": "workers_50", "name": "Grosse Belegschaft", "desc": "Heuere 50 Arbeiter an", "stat": "workers_hired", "goal": 50, "crystals": 3, "steam_id": "ACH_WORKERS_50"},
+    {"id": "upgrades_50", "name": "Ausbauer", "desc": "Kaufe 50 Ausbaustufen", "stat": "upgrade_levels", "goal": 50, "crystals": 1, "steam_id": "ACH_UPGRADES_50"},
+    {"id": "upgrades_500", "name": "Baumeister", "desc": "Kaufe 500 Ausbaustufen", "stat": "upgrade_levels", "goal": 500, "crystals": 5, "steam_id": "ACH_UPGRADES_500"},
+    {"id": "station_100", "name": "Hundert Stufen", "desc": "Bringe eine Station auf Stufe 100", "stat": "max_station_level", "goal": 100, "crystals": 5, "steam_id": "ACH_STATION_100"},
+    {"id": "separate_1k", "name": "Sieb und Rüttler", "desc": "Trenne 1'000 Einheiten Erde", "stat": "separated_total", "goal": 1000, "crystals": 2, "steam_id": "ACH_SEPARATE_1K"},
+    {"id": "smelt_100", "name": "Erste Glut", "desc": "Schmelze 100 Barren", "stat": "smelted_total", "goal": 100, "crystals": 3, "steam_id": "ACH_SMELT_100"},
+    {"id": "smelt_10k", "name": "Hüttenmeister", "desc": "Schmelze 10'000 Barren", "stat": "smelted_total", "goal": 10000, "crystals": 8, "steam_id": "ACH_SMELT_10K"},
+    {"id": "deplete_1", "name": "Ausgebeutet", "desc": "Erschöpfe eine Ebene", "stat": "levels_depleted", "goal": 1, "crystals": 1, "steam_id": "ACH_DEPLETE_1"},
+    {"id": "quests_10", "name": "Zuverlässig", "desc": "Hole 10 Tagesaufträge ab", "stat": "quests_claimed", "goal": 10, "crystals": 2, "steam_id": "ACH_QUESTS_10"},
+    {"id": "login_7", "name": "Eine Woche am Berg", "desc": "Hole 7 Tagesbelohnungen ab", "stat": "login_claims", "goal": 7, "crystals": 3, "steam_id": "ACH_LOGIN_7"}
+  ]
+}

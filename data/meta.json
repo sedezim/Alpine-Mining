@@ -1,0 +1,50 @@
+{
+  "_info": "Tagesaufträge, Tagesbelohnung (7-Tage-Kalender) und Wochenaufgabe. Belohnungen: franken (fest), income_min (so viele Minuten des aktuellen Einkommens, mindestens franken), crystals, boost {id, hours}. Ziel eines Tagesauftrags = base x tier_mult^(Tiefe-1).",
+  "daily": {
+    "tiers": {
+      "easy": {"name": "Leicht", "color": "#bdbdbd", "reward": {"franken": 50, "income_min": 5}},
+      "medium": {"name": "Mittel", "color": "#9e9e9e", "reward": {"franken": 100, "income_min": 10, "crystals": 1}},
+      "hard": {"name": "Schwer", "color": "#7e7e7e", "reward": {"franken": 250, "income_min": 20, "crystals": 2}}
+    },
+    "fixed": ["mine", "sell", "upgrade", "hire", "earn", "separate", "smelt", "deliver"],
+    "pool": ["sell_hand", "mine_big", "upgrade_big"],
+    "random_min": 1,
+    "random_max": 2,
+    "quests": {
+      "mine": {"tier": "easy", "text": "Baue %s Einheiten ab", "stat": "mined_total", "base": 300, "tier_mult": 1.6},
+      "sell": {"tier": "easy", "text": "Verkaufe %s Einheiten", "stat": "sold_units", "base": 300, "tier_mult": 1.6},
+      "upgrade": {"tier": "easy", "text": "Kaufe %s Ausbaustufen", "stat": "upgrade_levels", "base": 10, "tier_mult": 1.15},
+      "hire": {"tier": "medium", "text": "Heuere %s Arbeiter an", "stat": "workers_hired", "base": 3, "tier_mult": 1.05, "needs": "hire"},
+      "earn": {"tier": "medium", "text": "Verdiene %s Franken", "stat": "franken_earned", "base": 500, "tier_mult": 2.6},
+      "separate": {"tier": "medium", "text": "Trenne %s Einheiten Erde", "stat": "separated_total", "base": 200, "tier_mult": 1.3, "needs": "trenn"},
+      "smelt": {"tier": "hard", "text": "Schmelze %s Barren", "stat": "smelted_total", "base": 100, "tier_mult": 1.2, "needs": "ofen"},
+      "deliver": {"tier": "hard", "text": "Baue %s %s ab", "stat": "mined_{res}", "base": 400, "tier_mult": 1.1},
+      "sell_hand": {"tier": "easy", "text": "Verkaufe %s Mal von Hand im Lager", "stat": "manual_sells", "base": 3, "tier_mult": 1.0},
+      "mine_big": {"tier": "hard", "text": "Grosser Abbau: %s Einheiten", "stat": "mined_total", "base": 2000, "tier_mult": 1.6},
+      "upgrade_big": {"tier": "hard", "text": "Kaufe %s Ausbaustufen", "stat": "upgrade_levels", "base": 40, "tier_mult": 1.15}
+    }
+  },
+  "login": {
+    "_info": "Einmal pro Kalendertag abholen, Tag 1..7, danach wieder Tag 1. grace_days verpasste Tage sind erlaubt. Abholen nur, wenn das Gerätedatum nach dem letzten Abholtag liegt.",
+    "grace_days": 1,
+    "days": [
+      {"franken": 50, "income_min": 10},
+      {"franken": 80, "income_min": 15},
+      {"crystals": 2},
+      {"franken": 120, "income_min": 20},
+      {"boost": {"id": "mine", "hours": 1}},
+      {"franken": 200, "income_min": 30, "crystals": 2},
+      {"crystals": 8, "income_min": 60, "big": true}
+    ]
+  },
+  "weekly": {
+    "_info": "Eine Wochenaufgabe, fester Seed aus der Kalenderwoche.",
+    "pool": [
+      {"id": "w_mine", "text": "Baue diese Woche %s Einheiten ab", "stat": "mined_total", "goal": 50000},
+      {"id": "w_sell", "text": "Verkaufe diese Woche %s Einheiten", "stat": "sold_units", "goal": 50000},
+      {"id": "w_upgrades", "text": "Kaufe diese Woche %s Ausbaustufen", "stat": "upgrade_levels", "goal": 250},
+      {"id": "w_hire", "text": "Heuere diese Woche %s Arbeiter an", "stat": "workers_hired", "goal": 25}
+    ],
+    "reward": {"crystals": 10, "franken": 500, "income_min": 60}
+  }
+}

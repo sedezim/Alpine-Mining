@@ -1,0 +1,9 @@
+{
+  "_info": "Skins sind rein optisch (kein Spielvorteil) und nur mit Echtgeld oder Geschenkcode erhältlich (Produkt-IDs in scripts/core/store.gd). Im grauen Prototyp ändert ein Skin nur die Akzentfarben (accent: Mützen der Bergmannli, cart: Loren, cage: Aufzug).",
+  "items": [
+    {"id": "standard", "name": "Standard", "desc": "Graue Bergmannli.", "price": 0, "owned_from_start": true, "accent": "#d0d0d0", "cart": "#8a8a8a", "cage": "#a0a0a0"},
+    {"id": "rotkaeppli", "name": "Rote Zipfelmützen", "desc": "Klassische rote Zwergenmützen.", "price": 2, "accent": "#d04040", "cart": "#8a8a8a", "cage": "#a0a0a0"},
+    {"id": "messing", "name": "Messing-Loren", "desc": "Glänzende Loren und ein Aufzug aus Messing.", "price": 2, "accent": "#d0d0d0", "cart": "#c8a040", "cage": "#c8a040"},
+    {"id": "nacht", "name": "Grubenlicht", "desc": "Blaue Mützen mit Stirnlampe.", "price": 2, "accent": "#4070d0", "cart": "#6a6a7a", "cage": "#6a7aa0"}
+  ]
+}

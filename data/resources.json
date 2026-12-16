@@ -1,0 +1,30 @@
+{
+  "_info": "Alle Waren. kind: raw = wird abgebaut, product = entsteht in Trennanlage oder Ofen. price = Verkaufspreis in Franken pro Einheit. color = Grauton für den Prototyp (Grafik folgt in Meilenstein 2).",
+  "items": [
+    {"id": "erde", "name": "Erde", "kind": "raw", "price": 1, "color": "#8a7f74"},
+    {"id": "kies", "name": "Kies", "kind": "raw", "price": 2, "color": "#a3a3a3"},
+    {"id": "sand", "name": "Sand", "kind": "raw", "price": 3, "color": "#c2bba8"},
+    {"id": "lehm", "name": "Lehm", "kind": "raw", "price": 5, "color": "#9c8a78"},
+    {"id": "kalk", "name": "Kalk", "kind": "raw", "price": 8, "color": "#d6d6d0"},
+    {"id": "granit", "name": "Granit", "kind": "raw", "price": 12, "color": "#7d7d80"},
+    {"id": "kohle", "name": "Kohle", "kind": "raw", "price": 20, "color": "#3a3a3c"},
+    {"id": "eisenerz", "name": "Eisenerz", "kind": "raw", "price": 30, "color": "#7a6a66"},
+    {"id": "kupfererz", "name": "Kupfererz", "kind": "raw", "price": 45, "color": "#8a7a70"},
+    {"id": "zinnerz", "name": "Zinnerz", "kind": "raw", "price": 65, "color": "#8f8f96"},
+    {"id": "silbererz", "name": "Silbererz", "kind": "raw", "price": 100, "color": "#b4b4ba"},
+    {"id": "golderz", "name": "Golderz", "kind": "raw", "price": 160, "color": "#b0a888"},
+    {"id": "quarz", "name": "Quarz", "kind": "raw", "price": 250, "color": "#e4e4ea"},
+    {"id": "rohedelstein", "name": "Rohedelstein", "kind": "raw", "price": 400, "color": "#9a94a8"},
+    {"id": "humus", "name": "Humus", "kind": "product", "price": 1.5, "color": "#5e564e"},
+    {"id": "schlacke", "name": "Schlacke", "kind": "product", "price": 2, "color": "#4c4c50"},
+    {"id": "eisenbarren", "name": "Eisenbarren", "kind": "product", "price": 100, "color": "#6e6e74"},
+    {"id": "kupferbarren", "name": "Kupferbarren", "kind": "product", "price": 150, "color": "#8c7c74"},
+    {"id": "zinnbarren", "name": "Zinnbarren", "kind": "product", "price": 220, "color": "#a0a0a8"},
+    {"id": "silberbarren", "name": "Silberbarren", "kind": "product", "price": 340, "color": "#c8c8ce"},
+    {"id": "goldbarren", "name": "Goldbarren", "kind": "product", "price": 540, "color": "#c8bf98"}
+  ],
+  "currencies": [
+    {"id": "franken", "name": "Franken", "short": "Fr.", "color": "#e0e0e0"},
+    {"id": "crystals", "name": "Bergkristalle", "short": "Kristalle", "color": "#c8d8f0"}
+  ]
+}

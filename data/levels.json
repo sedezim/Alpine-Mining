@@ -1,0 +1,28 @@
+{
+  "_info": "Ebenen der Mine von oben nach unten. res = Hauptrohstoff, deposit = Vorkommen (endlich), rate = Abbau pro Hauer und Sekunde auf Stufe 1, unlock = Kosten in Franken, mix = kleine Anteile älterer Rohstoffe. Nach der festen Liste erzeugt 'generated' weitere Ebenen nach Regeln (Rohstoffe wiederholen sich mit mehr Vorkommen).",
+  "levels": [
+    {"res": "erde", "deposit": 3000, "rate": 0.5, "unlock": 0},
+    {"res": "kies", "deposit": 4000, "rate": 0.45, "unlock": 120, "mix": {"erde": 0.1}},
+    {"res": "sand", "deposit": 5000, "rate": 0.42, "unlock": 500, "mix": {"kies": 0.1}},
+    {"res": "lehm", "deposit": 5500, "rate": 0.4, "unlock": 1800, "mix": {"sand": 0.1}},
+    {"res": "kalk", "deposit": 6000, "rate": 0.37, "unlock": 6000, "mix": {"lehm": 0.08}},
+    {"res": "granit", "deposit": 6500, "rate": 0.34, "unlock": 18000, "mix": {"kalk": 0.08}},
+    {"res": "kohle", "deposit": 7000, "rate": 0.32, "unlock": 50000, "mix": {"granit": 0.08}},
+    {"res": "eisenerz", "deposit": 7500, "rate": 0.3, "unlock": 130000, "mix": {"kohle": 0.1}},
+    {"res": "kupfererz", "deposit": 8000, "rate": 0.28, "unlock": 340000, "mix": {"eisenerz": 0.08}},
+    {"res": "zinnerz", "deposit": 8500, "rate": 0.26, "unlock": 900000, "mix": {"kupfererz": 0.08}},
+    {"res": "silbererz", "deposit": 9000, "rate": 0.24, "unlock": 2400000, "mix": {"zinnerz": 0.08}},
+    {"res": "golderz", "deposit": 9500, "rate": 0.22, "unlock": 6500000, "mix": {"silbererz": 0.06}},
+    {"res": "quarz", "deposit": 10000, "rate": 0.2, "unlock": 17000000, "mix": {"golderz": 0.05}},
+    {"res": "rohedelstein", "deposit": 10000, "rate": 0.18, "unlock": 45000000, "mix": {"quarz": 0.05}}
+  ],
+  "generated": {
+    "_info": "Ab der letzten festen Ebene: Rohstoffe aus 'cycle' der Reihe nach, Vorkommen x deposit_growth und Kosten x unlock_growth pro Ebene, Abbau-Rate x rate_mult.",
+    "cycle": ["kohle", "eisenerz", "kupfererz", "zinnerz", "silbererz", "golderz", "quarz", "rohedelstein"],
+    "deposit_growth": 1.12,
+    "unlock_growth": 2.4,
+    "rate_mult": 1.0,
+    "mix_prev": 0.06
+  },
+  "visible_preview": 1
+}

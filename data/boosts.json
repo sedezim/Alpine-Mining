@@ -1,0 +1,14 @@
+{
+  "_info": "Verbesserungen gegen Bergkristalle (scripts/core/boost.gd). timed: zeitlich begrenzt, value = Zuschlag (+0.5 = +50 %), ein neuer Kauf verlängert nur die Zeit. Läuft in echter Zeit, auch offline. packs: dauerhafte Verbesserungspakete (Kristalle oder Echtgeld, Produkt-ID in store.gd). developer: Dankeschön bei jedem Skin-Kauf mit Echtgeld.",
+  "timed": [
+    {"id": "mine", "name": "Abbau-Schub", "desc": "+50 % Abbau der Hauer", "value": 0.5,
+     "options": [{"hours": 1, "crystals": 20}, {"hours": 4, "crystals": 60}, {"hours": 12, "crystals": 140}]},
+    {"id": "transport", "name": "Transport-Schub", "desc": "+50 % für Loren, Aufzug und Händler", "value": 0.5,
+     "options": [{"hours": 1, "crystals": 20}, {"hours": 4, "crystals": 60}, {"hours": 12, "crystals": 140}]}
+  ],
+  "combo": {"name": "Bergmanns-Kombi", "desc": "Abbau- und Transport-Schub je 4 Stunden", "hours": 4, "crystals": 100},
+  "packs": [
+    {"id": "pack_mine10", "name": "Abbau-Paket", "desc": "Dauerhaft +10 % Abbaurate", "stat": "mine", "value": 0.1, "crystals": 300}
+  ],
+  "developer": {"name": "Dank des Entwicklers", "desc": "+10 % Abbau und Transport", "hours": 1, "mine": 0.1, "transport": 0.1}
+}
