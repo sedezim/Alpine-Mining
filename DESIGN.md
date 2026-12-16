@@ -2,7 +2,7 @@
 
 Godot 4.7.2, GDScript, Compatibility-Renderer, Android und PC. Baut auf Ahnen Insel auf (Shop, Erfolge, Tagesaufträge, Tagesbelohnung, Offline-Fortschritt, Einführung, Geschenkcodes, Werte in data/*.json). Prestige wird nicht übernommen (Punkt 7).
 
-Status: Entwurf. Gebaut wird erst nach Freigabe durch Raphael.
+Status: Freigegeben am 16.12.2026. Meilenstein 1 (grauer Prototyp) ist gebaut und bereit für den ersten 10-Minuten-Test.
 
 ## 1. Name, Setting und Stimmung – entschieden (16.12.2026)
 
@@ -95,7 +95,7 @@ Status: Entwurf. Gebaut wird erst nach Freigabe durch Raphael.
 - Eine Aufgabe pro Thread.
 - Balancing über eine Tabelle, die Claude pflegt.
 - Kurze Spieltests: nach jeder Runde 10 Minuten spielen, drei Stichworte zurückmelden.
-- Git-Repo auf GitHub von Anfang an (wird erst nach Raphaels Freigabe eingerichtet).
+- Git-Repo von Anfang an (lokal angelegt am 16.12.2026, GitHub folgt).
 
 
 ## Übernahme aus Ahnen Insel (gelesen am 16.12.2026)
@@ -118,3 +118,15 @@ Ahnen Insel liegt unter E:\Neuer Ordner\Godot\AhnenInsel. Diese Teile passen fas
 Nicht übernommen: Prestige (prestige.json, Aufbruch, Ahnensteine), Skills mit Prestige-Bezug, negative Ereignisse (Räuber, Dürre), Sechseck-Karte, Altar und Ahnenstätte/Weltenbaum (ersetzt durch Bergdorf mit Museum).
 
 Hinweis: Ahnen Insel hat auch eine Steam-Anbindung (steam_bridge.gd). Für die PC-Version von Alpine Mining wäre das wiederverwendbar.
+
+
+## Stand Meilenstein 1 (16.12.2026)
+
+- Kette: Hauer -> Haufen der Ebene -> Loren -> Schachtfuss -> Aufzug -> Lager -> Trennanlage/Schmelzofen -> Händler -> Franken. Alles in Einheiten; der Engpass wird oben im Reiter Mine genannt und im Querschnitt orange markiert.
+- 14 feste Ebenen (Erde bis Rohedelstein), danach regelbasiert (levels.json "generated").
+- Kosten sanft polynomial: Ausbau = Basis x Stufe^1.7, Anheuern = Basis x Arbeiter^2.0; Ebenen-Stationen werden pro Ebene x2.3 teurer. Stufen bis 1000.
+- Löhne laufen pro Sekunde, auch offline; ohne Geld arbeiten alle langsamer (mindestens 30 %), keine Schulden.
+- Offline: höchstens 8 Stunden, 75 % Leistung.
+- Übernommen aus Ahnen Insel: Speichern mit Backup, Tagesaufträge, Tagesbelohnung, Wochenaufgabe, Erfolge, Schübe (statt Segen), Skins (statt Themen), Echtgeld-Shop im Testmodus, Geschenkcodes (eigener Schlüssel, Werkzeug tests/code_tool), Einführung mit 14 Schritten und Teilen-Zusatzquest.
+- Noch nicht drin (Meilenstein 2): Fundstücke, Ereignisse, Rezepte mit mehreren Zutaten, Bergdorf und Museum, Englisch, Grafik, Google-Play-Plugin.
+- Tests: tests/smoke (Logik, Speichern, Codes, Menüs), tests/sim (Balancing-Bot über 2 Stunden).

@@ -12,7 +12,8 @@ var _timer := 0.0
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
-	if "--no-save" in OS.get_cmdline_user_args():
+	# Tests (Szenen aus res://tests/) und "-- --no-save" fassen den echten Spielstand nie an.
+	if "--no-save" in OS.get_cmdline_user_args() or " ".join(OS.get_cmdline_args()).contains("res://tests/"):
 		enabled = false
 	if not enabled or not load_game():
 		GameState.new_game(true)
